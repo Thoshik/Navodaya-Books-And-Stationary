@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About NBS</title>
+  <link rel="stylesheet" href="./navbarstyle.css">
+  <style>
+    body {
+      font-family: 'Times New Roman', serif;
+    }
+
+    .topbox {
+      border: solid 2px blue;
+      padding: 15px;
+      margin: 15px;
+      font-style: italic;
+    }
+
+    .content-boxes {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin: 15px;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      flex: 1 1 45%; 
+      border: solid 2px blue;
+      padding: 10px;
+      min-width: 250px;
+
+      display: flex;             /* ✅ flexbox for text + image */
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .box .text {
+      flex: 1;
+    }
+
+    .box h2 {
+      margin-bottom: 10px;
+    }
+    
+    .bottombox {
+      border: solid 2px blue;
+      padding: 20px;
+      margin: 15px;
+
+      display: flex;            
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .bottombox .text {
+      flex: 1;
+    }
+
+    .Images {
+      width: 200px;          
+      height: auto;
+      object-fit: contain;
+    }
+
+    .maintext{
+      text-align: center;
+      font-size: large;
+      font-weight: 800;
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <div class="nav">
+      <div class="title">
+        <h2><a href="./index.html">NAVODAYA BOOKS, STATIONARY & XEROX</a></h2>
+      </div>
+      <div class="content">
+        <ul>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./Contact.html">Contact</a></li>
+          <li><a href="https://www.google.com/maps/place/Navodaya+books/@17.2122357,80.8282911,792m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a3683f288ac28d1:0x3b160398c7190b33!8m2!3d17.2122306!4d80.830866!16s%2Fg%2F11j006dvgq?entry=ttu" target="_blank">Direction</a></li>
+          <li><a href="./images.html">More Images</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="topbox">
+      <p class="maintext">
+        We offer school and college bags, all types of stationery, textbooks from 6th class onwards, and a wide range of competitive exam books.
+      </p>
+    </div>
+
+    <!-- Flex container for all product boxes -->
+    <div class="content-boxes">
+      <div class="box">
+        <div class="text">
+          <h2>🎒 School & College Bags</h2>
+          <p>Durable and stylish bags for students of all ages.</p>
+        </div>
+        <img class="Images" src="./images/bag.jpg" alt="Image of Bags">
+      </div>
+
+      <div class="box">
+        <div class="text">
+          <h2>🖊️ Stationery Items</h2>
+          <p>All types of pens, pencils, and essential stationery products.</p>
+        </div>
+        <img class="Images" src="./images/stationaryitems.jpg" alt="Image of Stationary Items">
+      </div>
+
+      <div class="box">
+        <div class="text">
+          <h2>📚 School Textbooks</h2>
+          <p>Books available for students from 6th class and above.</p>
+        </div>
+        <img class="Images" src="./images/textbooks.png" alt="Image of Textbooks">
+      </div>
+
+      <div class="box">
+        <div class="text">
+          <h2>📖 Competitive Exam Books</h2>
+          <p>SSC, RRB, UPSC, Banking, NEET, JEE, and many more.</p>
+        </div>
+        <img class="Images" src="./images/competativebooks.jpg" alt="Image of Competitive Exam Books">
+      </div>
+
+      <div class="box">
+        <div class="text">
+          <h2>📑 Study Materials & Guides</h2>
+          <p>Reference guides, question banks, and exam preparation materials.</p>
+        </div>
+        <img class="Images" src="./images/guides.jpg" alt="Image of Study Materials & Guides">
+      </div>
+
+      <div class="box">
+        <div class="text">
+          <h2>📓 Notebooks & Registers</h2>
+          <p>Different sizes and styles to meet school and college needs.</p>
+        </div>
+        <img class="Images" src="./images/registers.jpg" alt="Image of Notebooks & Registers">
+      </div>
+    </div>
+
+    <!-- Bottom Xerox Box -->
+    <div class="bottombox">
+      <div class="text">
+        <h2>🖨️ Xerox & Printing Services</h2>
+        <p>Quick and reliable photocopy and printing facilities for students and professionals.</p>
+      </div>
+      <img class="Images" src="./images/xerox.jpg" alt="Image of Xerox Machine">
+    </div>
+  </section>
+
+  <footer class="addressbox">
+    <p>
+      NAVODAYA BOOKS, STATIONARY & XEROX <br>
+      Municipal Complex, Opposite Bus Stand, Main Road Sathupally, Sathupally, Khammam District, Telangana - 507 303. <br>
+      📞 +91 9849347508
+    </p>
+  </footer>
+  
+</body>
+</html>
